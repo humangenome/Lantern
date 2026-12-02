@@ -57,7 +57,7 @@ Lantern works with the Steam version of Grounded 2 on Windows. Xbox, PlayStation
 2. Run it. At "Windows protected your PC" choose **More info**, then **Run anyway**.
 3. Open Lantern, press **+** and enter the server's IP and port. Select it and press **Connect**.
 
-If Windows says Smart App Control blocked the installer, wait a day or two for Windows to recognize the new version and run it again, or turn Smart App Control off in Windows Security under App & browser control.
+If Windows says Smart App Control blocked the installer, wait a day or two for Windows to recognize the new version and run it again.
 
 If the app closes to update and then won't open, download `LanternSetup-latest.exe` from the [latest release](https://github.com/HumanGenome/Lantern/releases/latest) and run it again.
 
