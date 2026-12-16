@@ -81,7 +81,7 @@ The server download (`LanternServer-v<version>.zip`) is on the [LanternServer re
 
 ## Source
 
-The server's source is at [HumanGenome/LanternServer](https://github.com/HumanGenome/LanternServer). The app ships as release files from this repo.
+The server's source is at [HumanGenome/LanternServer](https://github.com/HumanGenome/LanternServer). The app is closed source and ships as release files from this repo.
 
 ## FAQ
 
