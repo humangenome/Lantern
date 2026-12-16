@@ -51,11 +51,13 @@ Type admin commands in the app's **Console** tab with the server's admin passwor
 [SurvivalServers.com](https://www.survivalservers.com/services/game_servers/grounded2/?utm_source=github&utm_medium=readme_install&utm_campaign=lantern) runs Grounded 2 servers with LanternServer installed.
 
 ### Players
-Lantern works with the Steam version of Grounded 2 on Windows. Xbox, PlayStation and Game Pass or Microsoft Store copies cannot join a Lantern server.
+Lantern works with the Steam version of Grounded 2 on Windows. Xbox, PlayStation and Game Pass or Microsoft Store copies cannot join a Lantern server. Keep Steam open and signed in while you join.
 
 1. Download `LanternSetup-latest.exe` from the [latest release](https://github.com/HumanGenome/Lantern/releases/latest).
 2. Run it. At "Windows protected your PC" choose **More info**, then **Run anyway**.
 3. Open Lantern, press **+** and enter the server's IP and port. Select it and press **Connect**.
+
+Lantern also starts with Windows. To stop that, turn off **Start Lantern when Windows starts** in **Settings**.
 
 If Windows says Smart App Control blocked the installer, wait a day or two for Windows to recognize the new version and run it again.
 
@@ -91,7 +93,10 @@ Press **+** in Lantern and enter a name, the server's IP and its port. You only 
 Up to 4. Grounded 2 has four kids to pick from, and the server doesn't take one for itself, so 4 players get 4 different kids.
 
 ### Does it change my game?
-Lantern adds UE4SS and its join mod to the Grounded 2 game folder when you connect. Each connect also adds an intro-movie skip to the game's Game.ini and puts Lantern's Engine.ini in your Grounded 2 settings folder for the session. When the game closes, Lantern puts back the Engine.ini that was there before, or removes its own. It does not change the game's own files, and Steam updates the game as usual.
+Lantern adds UE4SS and its join mod to the Grounded 2 game folder when you connect. Each connect also adds an intro-movie skip to the game's Game.ini and puts Lantern's Engine.ini in your Grounded 2 settings folder for the session. When the game closes, Lantern puts back the Engine.ini that was there before, or removes its own. It does not change the game's own files, and Steam updates the game as usual. Grounded 2 started from Steam runs without Lantern.
+
+### How do I remove Lantern?
+Uninstall Lantern in Windows Settings. Then delete the `ue4ss` folder from `steamapps\common\Grounded2\Augusta\Binaries\Win64` in your Steam library, unless you use it for other mods. Your server list stays in `%APPDATA%\Lantern`.
 
 ### Can I bring my own world?
 Yes.
