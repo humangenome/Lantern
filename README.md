@@ -100,6 +100,8 @@ Yes.
 2. Zip the newest save folder of your world. Zip the folder itself, not only the files in it.
 3. In Lantern, select the server, press **World**, enter the server's admin password and upload the zip. The server backs up the current world first, then restarts on yours.
 
+Keep the save folder on your PC. The player who hosted the world at home can come back on the server as a new character without their gear. Everyone else keeps theirs.
+
 On a rented server, your host can also load it for you.
 
 ### Can I run the server on the PC I play on?
