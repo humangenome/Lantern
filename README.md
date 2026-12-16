@@ -94,7 +94,13 @@ Up to 4. Grounded 2 has four kids to pick from, and the server doesn't take one 
 Lantern adds UE4SS and its join mod to the Grounded 2 game folder when you connect. Each connect also adds an intro-movie skip to the game's Game.ini and puts Lantern's Engine.ini in your Grounded 2 settings folder for the session. When the game closes, Lantern puts back the Engine.ini that was there before, or removes its own. It does not change the game's own files, and Steam updates the game as usual.
 
 ### Can I bring my own world?
-Yes. In the server's **World** window, upload a zip of the save folder from your PC. The server backs up the current world first, then restarts on yours. On a rented server, your host can also load it for you.
+Yes.
+
+1. On your PC, open `%USERPROFILE%\Saved Games\Grounded2`, then the folder named with a long number. Each save in it is a folder with a `World.csav` file inside.
+2. Zip the newest save folder of your world. Zip the folder itself, not only the files in it.
+3. In Lantern, select the server, press **World**, enter the server's admin password and upload the zip. The server backs up the current world first, then restarts on yours.
+
+On a rented server, your host can also load it for you.
 
 ### Can I run the server on the PC I play on?
 No. Self-hosting is not supported yet (see Install), and a Lantern server runs its own copy of Grounded 2 on a separate machine.
