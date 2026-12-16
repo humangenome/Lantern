@@ -14,7 +14,7 @@
 
 # Lantern
 
-Grounded 2 has no dedicated server. Its multiplayer runs inside one player's game, so the world is only online while that player is playing. Lantern adds a Grounded 2 dedicated server. Players join it by IP with the Lantern app.
+Grounded 2 has no dedicated server. Its multiplayer runs inside one player's game, so the world is only online while one of you is hosting it. Lantern adds a Grounded 2 dedicated server. Players join it by IP with the Lantern app.
 
 Every player needs the Lantern app to join.
 
