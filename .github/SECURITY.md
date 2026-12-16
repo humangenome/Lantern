@@ -2,7 +2,7 @@
 
 ## Reporting a vulnerability
 
-If you have found a security issue in Lantern (the server, the in-game runtime, the launcher, or the admin API), please **do not** open a public GitHub issue.
+If you have found a security issue in Lantern (the server, the in-game mod, the app, or the admin API), please **do not** open a public GitHub issue.
 
 Open a private security advisory at https://github.com/HumanGenome/Lantern/security/advisories/new. That is the preferred channel.
 
@@ -10,7 +10,7 @@ Include:
 
 - A description of the vulnerability
 - Steps to reproduce
-- Affected component (server / runtime / launcher / API)
+- Affected component (server / in-game mod / app / API)
 - Lantern version
 - Whether the issue is currently being exploited
 
@@ -28,6 +28,6 @@ In scope:
 Out of scope:
 
 - Vulnerabilities in the host machine itself: those belong to whoever runs it
-- Vulnerabilities in retail Grounded 2: report those to the game's publisher
+- Vulnerabilities in Grounded 2 itself: report those to the game's publisher
 - Vulnerabilities in third-party mods running on Lantern
 - Cheating and anti-cheat concerns. Lantern does not provide anti-cheat.
