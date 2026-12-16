@@ -14,8 +14,6 @@ Include:
 - Lantern version
 - Whether the issue is currently being exploited
 
-Reports are acknowledged within 72 hours and triaged within 7 days.
-
 ## Scope
 
 In scope:
