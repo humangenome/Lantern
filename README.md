@@ -42,6 +42,8 @@ Type admin commands in the app's **Console** tab with the server's admin passwor
 </p>
 
 ### Also on the server
+- **Up to 4 players:** the server doesn't take one of Grounded 2's four teens for itself, so 4 players get 4 different teens.
+- **Password protection:** only players with the password can join. Server lists show the server as locked.
 - **Mods:** UE4SS Lua mods load on both the server and the players' games. See [docs/MODS.md](docs/MODS.md).
 - **Shows up in server lists:** server lists, monitoring tools and Discord bots can read the server's name, status and player count.
 
@@ -83,15 +85,6 @@ The server's source is at [HumanGenome/LanternServer](https://github.com/HumanGe
 
 ## FAQ
 
-### Which copy of Grounded 2 do players need?
-The Steam version on a Windows PC. Xbox, PlayStation, Game Pass and Microsoft Store copies can't join, so crossplay friends on those can't either.
-
-### How do I join a server?
-Press **+** in Lantern and enter a name, the server's IP and its port. You only enter the game port. Lantern works out the others. Select the server and press **Connect**.
-
-### How many players can join?
-Up to 4. Grounded 2 has four kids to pick from, and the server doesn't take one for itself, so 4 players get 4 different kids.
-
 ### Does it change my game?
 Lantern adds UE4SS and its join mod to the Grounded 2 game folder when you connect. Each connect also adds an intro-movie skip to the game's Game.ini and puts Lantern's Engine.ini in your Grounded 2 settings folder for the session. When the game closes, Lantern puts back the Engine.ini that was there before, or removes its own. It does not change the game's own files, and Steam updates the game as usual. Grounded 2 started from Steam runs without Lantern.
 
@@ -108,9 +101,6 @@ Yes.
 Keep the save folder on your PC. The player who hosted the world at home can come back on the server as a new character without their gear. Everyone else keeps theirs.
 
 On a rented server, your host can also load it for you.
-
-### Can I run the server on the PC I play on?
-No. Self-hosting is not supported yet (see Install), and a Lantern server runs its own copy of Grounded 2 on a separate machine.
 
 ### Does the app update itself?
 Yes. It checks for a new version when it starts and every 5 minutes, and verifies each signed download. Then it restarts itself on the new version within seconds. If Grounded 2 is running or you're joining a server, it waits until the game closes.
