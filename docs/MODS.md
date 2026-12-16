@@ -15,7 +15,7 @@ Your mods only load when you press **Connect** in Lantern. Grounded 2 started fr
 
 ## Add a mod to the server
 
-The server loads mods from `ue4ss\Mods`, in the same layout. If you add a line to `mods.txt` there, keep Windows line endings
+The server loads mods from `ue4ss\Mods` in the server download, in the same layout. If you add a line to `mods.txt` there, keep Windows line endings
 (CRLF): UE4SS can misread a file that mixes both kinds. On a rented server, ask your host to add the mod.
 
 ## List your mods in the app

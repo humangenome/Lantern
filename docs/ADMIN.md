@@ -5,7 +5,7 @@ settings for you. Hosting your own is [not supported yet](https://github.com/Hum
 
 ## Ports
 
-Players only enter the gameplay port. The app works out the others from it, so each one keeps its distance from it.
+Players only enter the gameplay port. The app works out the others from these offsets, so keep them when you change it.
 
 | Offset | Default | Purpose | Proto |
 |--------|---------|---------|-------|
@@ -65,9 +65,11 @@ These requests are signed with a key made from the RCON password. The headers an
 | `ServerName` | `Lantern Grounded 2 Server` | The name in server lists |
 | `GameplayPort`, `QueryPort`, `RconPort`, `HttpPort` | 7777, 7779, 7780, 7781 | The ports above. Change all four together. |
 | `RconPassword` | empty | The admin password. While it is empty, the console and the **World** window are off. |
-| `LanternAuthPassword` | empty | The password the app asks players for. The host gives the same password to the game. `ServerPassword` is an old setting that does nothing. |
+| `LanternAuthPassword` | empty | The password the app asks players for. The host gives the game the same one. |
 | `SnapshotsEnabled` | `true` | Also backs up the world when the game saves, at most once every 45 seconds. These backups are deleted after 30 days. |
 | `Mods` | empty | The mods the app lists for this server. See [MODS.md](MODS.md#list-your-mods-in-the-app). |
+
+`ServerPassword` is an old setting that does nothing.
 
 ## What is in the server download
 
@@ -80,5 +82,5 @@ engine-ini\              example Engine.ini files for the server and the player
 redist\                  software renderer for a PC with no graphics card, and the UE4SS loader
 warp\                    notes on the software renderer
 host-instance.ps1        starts the game on a fixed set of processor cores, nothing else
-steam_appid.txt
+steam_appid.txt          Grounded 2's Steam ID
 ```
