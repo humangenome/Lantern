@@ -15,9 +15,10 @@ Players only enter the gameplay port. The app works out the others from these of
 | +3 | 7780 | RCON, for the app's **Console** tab | TCP |
 | +4 | 7781 | HTTP API: the app checks the server here before it joins, and the **World** window uses it | TCP |
 
-Open/forward each externally-reachable port (+0, +2, +3, +4). The reserved port
-(+1) is not listened on and needs no firewall rule. With +4 closed, the server can still show as online, but
-**Connect** waits and then says the server hasn't loaded its world.
+Open and forward +0, +2 and +4. With +4 closed, the server can still show as online, but
+**Connect** waits and then says the server hasn't loaded its world. Don't forward +3: RCON sends your password
+unencrypted. To use the Console tab from outside your network, use a VPN, or let in only the IP address you connect
+from, on your router and in the server's firewall. The reserved port (+1) is not listened on and needs no firewall rule.
 
 ## Console commands
 
